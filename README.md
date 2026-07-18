@@ -44,5 +44,3 @@ README.md
 
 ## Author
 
-Ankush Saklani
-BCA Final Year Project
