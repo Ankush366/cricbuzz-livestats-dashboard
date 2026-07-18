@@ -42,5 +42,5 @@ requirements.txt
 README.md
 ```
 
-## Author
+
 
